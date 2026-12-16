@@ -1,10 +1,11 @@
-// All texts of overlay, login and editor in the four languages.
-export const LANGS = ['en', 'de', 'ru', 'fr'];
+// All texts of overlay, login and editor in the five languages.
+export const LANGS = ['en', 'de', 'ru', 'fr', 'es'];
 
 const plural = {
   en: (n, one, many) => (n === 1 ? one : many),
   de: (n, one, many) => (n === 1 ? one : many),
   fr: (n, one, many) => (n <= 1 ? one : many),
+  es: (n, one, many) => (n === 1 ? one : many),
   // Russian: 1 победа, 2-4 победы, 5+ побед
   ru: (n, one, few, many) => (n % 10 === 1 && n % 100 !== 11 ? one : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 10 || n % 100 >= 20) ? few : many),
 };
@@ -134,6 +135,37 @@ export const TEXTS = {
     loginEyebrow: 'Éditeur d’overlay', loginH: 'Connexion', loginSub: 'Après la connexion, tu arrives directement dans l’éditeur de tes overlays OBS.', loginUser: 'Nom d’utilisateur', loginPass: 'Mot de passe', loginBtn: 'Se connecter',
     loginWrong: 'Nom d’utilisateur ou mot de passe incorrect.', loginMissing: 'Saisis le nom d’utilisateur et le mot de passe.', loginLocked: 'Trop d’essais. Réessaie dans 15 minutes.',
     loginDisabled: 'La connexion n’est pas encore configurée sur ce serveur : ajoute ADMIN_PASSWORD dans le fichier .env et redémarre le serveur.', loginNoServer: 'Le serveur RocketWatchr est injoignable pour le moment.',
+  },
+  es: {
+    stat: { score: 'Puntos', goals: 'Goles', assists: 'Asist.', saves: 'Paradas', shots: 'Tiros', demos: 'Demos', touches: 'Toques', shotpct: '% tiro', mvp: 'MVP' },
+    winsLosses: 'Victorias · Derrotas', mmr: 'MMR', div: 'Div.', toNext: (n, x) => `+${n} para <s>${x}</s>`, unranked: 'Sin clasificación', top: 'Cima',
+    streak: (n) => (n > 0 ? `${n} ${plural.es(n, 'victoria seguida', 'victorias seguidas')}` : `${-n} ${plural.es(-n, 'derrota seguida', 'derrotas seguidas')}`),
+    noGames: 'Aún no hay partidas de este modo en esta sesión.', waiting: 'Esperando la siguiente partida', win: 'Victoria', loss: 'Derrota',
+    tiers: ['Bronce', 'Plata', 'Oro', 'Platino', 'Diamante', 'Campeón', 'Gran campeón', 'Leyenda supersónica'],
+    tabOverlay: 'Overlay', tabRanks: 'Jugador y rangos', tabStats: 'Estadísticas', logout: 'Cerrar sesión', loading: 'Cargando…', langLabel: 'Idioma',
+    stLive: 'Conectado a Rocket League', stWait: 'Esperando a Rocket League', stDemo: 'Modo demo (datos de ejemplo)', stMatch: 'En partida',
+    overlay: 'Overlay', name: 'Nombre', layout: 'Disposición', layoutBar: 'Barra en directo', layoutCard: 'Tarjeta de sesión', layoutFeed: 'Feed de acciones',
+    newOverlay: 'Nuevo', duplicate: 'Duplicar', remove: 'Eliminar', removeAsk: '¿Eliminar este overlay?', lastOverlay: 'El último overlay no se puede eliminar.',
+    obs: 'Añadir a OBS', copy: 'Copiar', copied: '¡Copiado!', obsHint: 'OBS: Añadir fuente → Navegador → pega la URL. Anchura {w}, altura {h}.',
+    barStats: 'Estadísticas en la barra', showName: 'Mostrar tu nombre', hideIdle: 'Ocultar la barra entre partidas',
+    modes: 'Modos que se van alternando', cycle: 'Cambiar cada (segundos)', followLive: 'Durante una partida, mostrar ese modo', onlyPlayed: 'Solo los modos jugados en esta sesión',
+    symbols: 'Símbolo de rango', symOwn: 'Emblemas de RocketWatchr', symImg: 'Mis propias imágenes', symNote: 'Pon tus imágenes en data/ranks, con nombres como champion-2.png o supersonic-legend.png. Si falta una imagen, sale el emblema.',
+    cardParts: 'Mostrar en la tarjeta', partStreak: 'Racha', partMmr: 'MMR y progreso', partStats: 'Totales', partLast: 'Últimos cinco resultados', cardStats: 'Totales en la tarjeta',
+    feedEvents: 'Eventos', feedSeconds: 'Mostrar durante (segundos)', showPoints: 'Mostrar puntos',
+    ev: { goal: 'Gol', assist: 'Asistencia', save: 'Parada', epicsave: 'Parada épica', shot: 'Tiro a puerta', demolish: 'Demolición', hattrick: 'Triplete', mvp: 'MVP', win: 'Victoria', loss: 'Derrota' },
+    design: 'Diseño', blue: 'Equipo azul', orange: 'Equipo naranja', panel: 'Opacidad del fondo (%)', scale: 'Tamaño (%)', overlayLang: 'Idioma del overlay', resetDesign: 'Restablecer diseño',
+    preview: 'Vista previa', checker: 'Fondo de cuadros = transparente en OBS', saveError: 'No se ha podido guardar, revisa el servidor',
+    player: 'Jugador', playerName: 'Tu nombre en Rocket League', playerHint: 'Vacío = el jugador al que sigue la cámara mientras juegas.', detected: 'Detectado: {n}',
+    ranks: 'Rangos', ranksHint: 'Rocket League no comparte el rango ni el MMR con otros programas. Introdúcelos aquí; después de una partida puedes escribir el nuevo MMR en la página de estadísticas.',
+    mode: 'Modo', tier: 'Rango', division: 'División', divFrom: 'Div. desde', divTo: 'Siguiente div. en', saved: 'Guardado',
+    playlists: 'ID de playlists', playlistsHint: 'El juego solo envía un número por modo. Si un modo competitivo aparece como desconocido, asígnalo aquí.', unknown: 'Última playlist desconocida: {n}', assign: 'Asignar a', none: 'Ninguno',
+    session: 'Sesión', sessionSince: 'Contando desde {t}', sessionNew: 'Nueva sesión',
+    stTotal: 'Histórico', stMatches: 'Partidas', stWinRate: '% de victorias', stGoalsPer: 'Goles / partida', stSavesPer: 'Paradas / partida', stMvp: 'MVP',
+    stChartPick: 'Elige un modo arriba para ver su MMR.', stChart: 'Evolución del MMR', stChartNone: 'Todavía no has apuntado ningún MMR en este modo.', stList: 'Partidas', stDate: 'Cuándo', stResult: 'Resultado', stMmrAfter: 'MMR después', stDelete: 'Eliminar partida', stEmpty: 'Aún no hay partidas guardadas. Aparecerán aquí después de tu primera partida con RocketWatchr en marcha.',
+    stOther: 'Otros modos', stAll: 'Todos los modos',
+    loginEyebrow: 'Editor de overlays', loginH: 'Iniciar sesión', loginSub: 'Después de iniciar sesión entras directamente en el editor de tus overlays de OBS.', loginUser: 'Nombre de usuario', loginPass: 'Contraseña', loginBtn: 'Iniciar sesión',
+    loginWrong: 'El nombre de usuario o la contraseña no son correctos.', loginMissing: 'Introduce el nombre de usuario y la contraseña.', loginLocked: 'Demasiados intentos. Vuelve a probar dentro de 15 minutos.',
+    loginDisabled: 'El inicio de sesión aún no está configurado en este servidor: pon ADMIN_PASSWORD en el archivo .env y reinicia el servidor.', loginNoServer: 'Ahora mismo no se puede conectar con el servidor de RocketWatchr.',
   },
 };
 
