@@ -4,7 +4,7 @@ import { SIZES, emblem, mount, tierName } from './render.js';
 
 const $ = (id) => document.getElementById(id);
 const esc = (v) => String(v ?? '').replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
-const NAMES = { en: 'English', de: 'Deutsch', ru: 'Русский', fr: 'Français' };
+const NAMES = { en: 'English', de: 'Deutsch', ru: 'Русский', fr: 'Français', es: 'Español' };
 const BAR_STATS = ['score', 'goals', 'assists', 'saves', 'shots', 'demos', 'touches'];
 const CARD_STATS = ['goals', 'assists', 'saves', 'shots', 'shotpct', 'mvp', 'demos', 'score'];
 const FEED_EVENTS = ['goal', 'assist', 'save', 'epicsave', 'shot', 'demolish', 'hattrick', 'mvp', 'win', 'loss'];

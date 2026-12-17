@@ -18,7 +18,7 @@ Show your **Rocket League** stats in your OBS stream: the live score and your nu
 - Rank symbols in the Watchr style, or your own images if you prefer
 - An editor in your browser with a live preview, protected by a login if you set a password, and every change shows up in OBS right away
 - A **Statistics** page with every match, your win rate, goals and saves per match, MVPs and your MMR over time, saved on your server
-- Editor and overlay in English, German, Russian and French
+- Editor and overlay in English, German, Russian, French and Spanish
 - Data from the official Rocket League Stats API on your own PC: no account, no third-party server
 
 ## What it looks like

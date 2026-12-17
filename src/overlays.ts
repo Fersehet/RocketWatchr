@@ -8,7 +8,7 @@ export const BAR_STATS = ['score', 'goals', 'assists', 'saves', 'shots', 'demos'
 export const CARD_STATS = ['goals', 'assists', 'saves', 'shots', 'shotpct', 'mvp', 'demos', 'score'] as const;
 /** Statfeed events the overlay can show (lower-case EventName from the Stats API, plus win/loss at the end) */
 export const FEED_EVENTS = ['goal', 'assist', 'save', 'epicsave', 'shot', 'demolish', 'hattrick', 'mvp', 'win', 'loss'] as const;
-export const LANGS = ['en', 'de', 'ru', 'fr'] as const;
+export const LANGS = ['en', 'de', 'ru', 'fr', 'es'] as const;
 
 export type Style = {
   lang: (typeof LANGS)[number];

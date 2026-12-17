@@ -119,6 +119,9 @@ td.num, th.num { text-align: right; }
   .top { flex-wrap: wrap; padding: 10px 14px; }
   .tabs { margin-left: 0; order: 3; width: 100%; overflow-x: auto; }
 }
+@media (max-width: 420px) {
+  .tabs button { padding-inline: 10px; white-space: nowrap; }
+}
 /* Loading screen: same build-up as the other Watchrs (speed lines, launch, boost, name, bar), then the idle loop until the data is in */
 .intro { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; background: radial-gradient(60% 50% at 50% 50%, #0b1a33 0%, var(--bg) 70%); transition: opacity .6s ease, filter .6s ease, visibility 0s .6s; }
 .intro.done { opacity: 0; filter: blur(14px); visibility: hidden; pointer-events: none; }

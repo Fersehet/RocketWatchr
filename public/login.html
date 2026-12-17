@@ -40,7 +40,7 @@
       import { LANGS, TEXTS, guessLang } from '/js/i18n.js';
       const $ = (id) => document.getElementById(id);
       let lang = guessLang();
-      const NAMES = { en: 'English', de: 'Deutsch', ru: 'Русский', fr: 'Français' };
+      const NAMES = { en: 'English', de: 'Deutsch', ru: 'Русский', fr: 'Français', es: 'Español' };
       $('lang').innerHTML = LANGS.map((l) => `<option value="${l}">${NAMES[l]}</option>`).join('');
       let msgKey = '';
       function paint() {
